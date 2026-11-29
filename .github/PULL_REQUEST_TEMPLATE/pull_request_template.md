@@ -73,7 +73,7 @@
 - [ ] **Priority**: `priority:___` (critical, high, medium, low)
 - [ ] **Size**: `size:___` (xs, s, m, l, xl)
 
-See [labels.yml](../labels.yml) for label definitions.
+See the [central label set](https://github.com/JacobPEvans/.github/blob/main/.github/labels.yml) for label definitions.
 
 ## Checklist
 
