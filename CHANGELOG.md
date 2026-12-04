@@ -1,5 +1,28 @@
 # Changelog
 
+## [1.20.0](https://github.com/dryvist/.github/compare/v1.19.3...v1.20.0) (2026-12-04)
+
+
+### Features
+
+* add max age to flake-lock freshness ([#426](https://github.com/dryvist/.github/issues/426)) ([eb01e3e](https://github.com/dryvist/.github/commit/eb01e3e633b89a63c9097f63305183f952ce2888))
+* **ci-gate:** add blocking gitleaks and trufflehog secret scans ([#427](https://github.com/dryvist/.github/issues/427)) ([12df22e](https://github.com/dryvist/.github/commit/12df22eadccd6b248ecb2d541d631d8bcf2c44e7))
+* **ci:** add a reusable agent-platform conformance check ([#441](https://github.com/dryvist/.github/issues/441)) ([198f25d](https://github.com/dryvist/.github/commit/198f25d695819a48e73f5a7723b47c5bd4839a7c))
+* **conformance:** check Ansible defaults for prompt-like keys ([#445](https://github.com/dryvist/.github/issues/445)) ([d85fdaf](https://github.com/dryvist/.github/commit/d85fdaffa8bb5382c3e3764c3de8922feb517399))
+* **precommit:** add agent platform conformance hooks ([#437](https://github.com/dryvist/.github/issues/437)) ([c4acf31](https://github.com/dryvist/.github/commit/c4acf3112c9b7b090725f473b2103f60abd84afb))
+* **renovate:** pass the shared presets through to JacobPEvans/.github ([#423](https://github.com/dryvist/.github/issues/423)) ([c135521](https://github.com/dryvist/.github/commit/c135521e6e36fae48baf6895829291a64c528d93))
+* **renovate:** Saturday-only cadence with one grouped PR per repository ([#420](https://github.com/dryvist/.github/issues/420)) ([11ac1d9](https://github.com/dryvist/.github/commit/11ac1d93bca2c1b394d3a7d2bd9608ed9a25bc16))
+* **workflows:** add the OpenHands review required-workflow caller ([#449](https://github.com/dryvist/.github/issues/449)) ([0079c92](https://github.com/dryvist/.github/commit/0079c9223dd03afbcda7c60830b94e0c9e9fd574))
+
+
+### Bug Fixes
+
+* **ci-gate:** cap secret-scan jobs at five minutes ([#428](https://github.com/dryvist/.github/issues/428)) ([d9c8b62](https://github.com/dryvist/.github/commit/d9c8b6295b28e6e9fe47ff39cfba8c7aa8f88b73))
+* **ci:** path-filter agent-platform fixtures triggers and scope cancellation to pull requests ([#446](https://github.com/dryvist/.github/issues/446)) ([3499a56](https://github.com/dryvist/.github/commit/3499a56413cc61fc686a78d1aae90b6a9b3c7b22))
+* **conformance:** validate inline prompt parameter text ([#444](https://github.com/dryvist/.github/issues/444)) ([746e4fc](https://github.com/dryvist/.github/commit/746e4fc64cb8e58ac8c7e114a725422c3aff82ba))
+* **labels:** inherit the label set from JacobPEvans/.github instead of keeping a copy ([#451](https://github.com/dryvist/.github/issues/451)) ([766a495](https://github.com/dryvist/.github/commit/766a495debfa181c7e0c9e969a49f59dd26b0ca4))
+* **pre-commit:** wait for the ansible-lint lock without busy-polling ([#433](https://github.com/dryvist/.github/issues/433)) ([32fe387](https://github.com/dryvist/.github/commit/32fe3877f211cab494f57999e6ceac079553788e))
+
 ## [1.19.3](https://github.com/dryvist/.github/compare/v1.19.2...v1.19.3) (2026-10-17)
 
 
