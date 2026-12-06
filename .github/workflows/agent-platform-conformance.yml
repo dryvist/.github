@@ -1,10 +1,10 @@
 # Run the shared conformance hooks against every tracked caller file.
-# job.workflow_sha selects the template and schema at the workflow's pinned commit.
+# job.workflow_sha resolves to the commit the floating major tag points at.
 # https://docs.github.com/en/actions/reference/workflows-and-actions/contexts#job-context
-# Caller example (replace <sha> with this workflow's full commit SHA):
+# Caller example:
 # jobs:
 #   conformance:
-#     uses: dryvist/.github/.github/workflows/agent-platform-conformance.yml@<sha>
+#     uses: dryvist/.github/.github/workflows/agent-platform-conformance.yml@v1
 #     permissions:
 #       contents: read
 ---
