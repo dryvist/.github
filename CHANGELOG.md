@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.20.1](https://github.com/dryvist/.github/compare/v1.20.0...v1.20.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* **ci:** run the OpenHands review from the v4 line ([#458](https://github.com/dryvist/.github/issues/458)) ([d2aa4b7](https://github.com/dryvist/.github/commit/d2aa4b7d1dfe293ef37c9da3d191680f959fd03d))
+
 ## [1.20.0](https://github.com/dryvist/.github/compare/v1.19.3...v1.20.0) (2026-12-04)
 
 
