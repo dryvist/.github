@@ -11,7 +11,7 @@
 # references). Everything else falls through to zizmor's implicit
 # `hash-pin` default.
 #
-# First-party owners (`dryvist/*`, `JacobPEvans/*`, `JacobPEvans-personal/*`)
+# First-party owners (`dryvist/*`, `JacobPEvans/*`)
 # float on major tags (`@v1`); pr-policy.yml enforces the `@v<major>` form.
 rules:
   # `secrets: inherit` from thin callers into first-party (dryvist/*)
@@ -49,7 +49,6 @@ rules:
         # First-party: floating major tags, checked by pr-policy.yml.
         dryvist/*: ref-pin
         JacobPEvans/*: ref-pin
-        JacobPEvans-personal/*: ref-pin
         # google/* (osv-scanner-action) — same trusted-publisher family as googleapis/*.
         google/*: ref-pin
         googleapis/*: ref-pin
