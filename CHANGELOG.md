@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.20.2](https://github.com/dryvist/.github/compare/v1.20.1...v1.20.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* drop a retired account name from the first-party owner list ([#461](https://github.com/dryvist/.github/issues/461)) ([ac1c216](https://github.com/dryvist/.github/commit/ac1c2168016baa1a8fa92c56315f66e3567a7895))
+
 ## [1.20.1](https://github.com/dryvist/.github/compare/v1.20.0...v1.20.1) (2026-12-19)
 
 
