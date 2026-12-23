@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.20.3](https://github.com/dryvist/.github/compare/v1.20.2...v1.20.3) (2026-12-23)
+
+
+### Bug Fixes
+
+* **ai-review:** call the shared review workflows at the current major version ([#463](https://github.com/dryvist/.github/issues/463)) ([33ae42a](https://github.com/dryvist/.github/commit/33ae42a4fc5153c8aa262380678e4b2de1262048))
+
 ## [1.20.2](https://github.com/dryvist/.github/compare/v1.20.1...v1.20.2) (2026-12-22)
 
 
