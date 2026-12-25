@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.20.4](https://github.com/dryvist/.github/compare/v1.20.3...v1.20.4) (2026-12-25)
+
+
+### Bug Fixes
+
+* **ci:** run the required checks of private repositories on our runners ([#465](https://github.com/dryvist/.github/issues/465)) ([ab99742](https://github.com/dryvist/.github/commit/ab9974296a516e0bb9d4cbad2e6fc7c699478366))
+
 ## [1.20.3](https://github.com/dryvist/.github/compare/v1.20.2...v1.20.3) (2026-12-23)
 
 
