@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.21.0](https://github.com/dryvist/.github/compare/v1.20.4...v1.21.0) (2026-12-28)
+
+
+### Features
+
+* **precommit:** offer one ansible-lint hook for all repositories ([#467](https://github.com/dryvist/.github/issues/467)) ([21952e0](https://github.com/dryvist/.github/commit/21952e03a33452e62fd7efbca14187e8e8719df7))
+
 ## [1.20.4](https://github.com/dryvist/.github/compare/v1.20.3...v1.20.4) (2026-12-25)
 
 
