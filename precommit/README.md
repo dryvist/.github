@@ -25,6 +25,8 @@ precommit/
 │   ├── ansible-lint.yml         # canonical .ansible-lint
 │   ├── tflint.hcl               # canonical .tflint.hcl
 │   └── yamllint.yml             # canonical .yamllint.yml
+├── hooks/
+│   └── ansible-lint.sh          # install, then lint under a machine-wide lock
 ├── templates/
 │   ├── base.yaml                # common 80% (no language-specific hooks)
 │   ├── terraform.yaml           # base + terraform_fmt/validate/tflint/docs
@@ -196,6 +198,7 @@ This directory exposes the following surfaces:
 | `configs/ansible-lint.yml` | Canonical ansible-lint (production profile, fqcn + no-changed-when) |
 | `configs/tflint.hcl` | Canonical tflint (terraform plugin, recommended preset, docs rules) |
 | `configs/yamllint.yml` | Canonical yamllint (line-length 160 warn, octal forbidden, ansible-lint-compatible) |
+| `hooks/ansible-lint.sh` | The hook `ansible-lint` of `.pre-commit-hooks.yaml`; needs ansible-lint and ansible-galaxy on the PATH |
 | `templates/base.yaml` | Common-80% static `.pre-commit-config.yaml` for non-Nix consumers |
 | `templates/terraform.yaml` | `base` plus terraform_fmt / validate / tflint / docs |
 | `templates/ansible.yaml` | `base` plus ansible-lint + yamllint |
