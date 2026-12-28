@@ -1,8 +1,9 @@
 # dryvist ansible pre-commit template (non-Nix consumers).
 #
-# Includes the base hook set plus ansible-lint + yamllint. Both consume
-# canonical configs from dryvist/.github at precommit/configs/, which
-# the consumer materializes alongside .pre-commit-config.yaml:
+# Includes the base hook set plus yamllint. ansible-lint runs at every push, from
+# precommit/ansible.yaml in jpe-ansible/.github. Both read canonical configs from
+# dryvist/.github at precommit/configs/, which the consumer materializes alongside
+# .pre-commit-config.yaml:
 #
 #   gh api repos/dryvist/.github/contents/precommit/configs/ansible-lint.yml \
 #     -H "Accept: application/vnd.github.raw" > .ansible-lint
@@ -45,12 +46,6 @@ repos:
           - --min-confidence=medium
           - --config
           - zizmor.yml
-
-  # Needs ansible-lint and ansible-galaxy on the PATH.
-  - repo: https://github.com/dryvist/.github
-    rev: v1.21.0
-    hooks:
-      - id: ansible-lint
 
   - repo: https://github.com/adrienverge/yamllint
     rev: v1.38.0
